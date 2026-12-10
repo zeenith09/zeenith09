@@ -90,5 +90,3 @@ ___
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" alt="Spring Boot" width="40" height="40"/>
 </p>
 
-___
-<p align="center"><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=zeenith09&" alt="zeenith09" /></p>
